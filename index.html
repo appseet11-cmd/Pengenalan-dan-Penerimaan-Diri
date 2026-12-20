@@ -283,20 +283,37 @@ footer a:hover { text-decoration: underline; }
 .materi-section h2 { font-size: 1.25rem; }
 .internal-nav ul { justify-content: flex-start; }
 }
-/* ================= TOMBOL BACK ================= */
-.nav-tabs a.btn-back {
-    background: transparent !important;
-    color: #555 !important;
-    font-weight: 600;
-    border: none;
-    box-shadow: none;
-    margin-left: 8px;
-    transition: color 0.3s ease, text-shadow 0.3s ease;
+/* Mengatur container agar item berbaris horizontal dan rapi */
+.internal-nav ul {
+  display: flex;
+  flex-wrap: wrap; /* Agar tetap responsif di layar kecil */
+  align-items: center; /* Posisi vertikal tengah */
+  gap: 12px; /* Jarak antar tombol */
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
-.nav-tabs a.btn-back:hover {
-    background: transparent !important;
-    color: #00E5FF !important;
-    text-shadow: 0 0 8px rgba(0, 229, 255, 0.6);
+
+/* Mengatur ukuran font dan gaya dasar untuk semua link di navigasi */
+.internal-nav ul li a {
+  font-size: 16px; /* Ganti dengan ukuran font asli yang Anda gunakan */
+  text-decoration: none;
+  color: #333; /* Sesuaikan dengan warna tema Anda */
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Memastikan tombol Back mewarisi ukuran font yang sama persis */
+.internal-nav ul li a.btn-back {
+  font-size: inherit; /* Mengikuti ukuran font dari .internal-nav ul li a */
+  font-weight: normal; /* Opsional: sesuaikan ketebalan font */
+  /* Anda bisa menambahkan padding atau border di sini jika ingin tampilan tombol yang lebih jelas */
+}
+
+/* Opsional: Efek hover agar konsisten */
+.internal-nav ul li a:hover,
+.internal-nav ul li a.btn-back:hover {
+  color: #0056b3; /* Ganti dengan warna hover Anda */
 }
 </style>
 </head>
@@ -332,8 +349,8 @@ footer a:hover { text-decoration: underline; }
     <li><a href="#permasalahan">Permasalahan</a></li>
     <li><a href="#solusi">Solusi</a></li>
     <li><a href="#kesimpulan">Kesimpulan</a></li>
+    <li><a href="https://appseet11-cmd.github.io/New-BK56/#bidang-layanan" class="btn-back">← Back</a></li>
   </ul>
-  <a href="https://appseet11-cmd.github.io/New-BK56/#bidang-layanan" class="btn-back">← Back</a>
 </nav>
 
 <main class="container">
